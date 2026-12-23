@@ -4,10 +4,10 @@
 
 *Automation R&D engineer. I take equipment from prototype to on-site deployment: firmware, motor and sensor control, fieldbus, and the software around it.*
 
-**韌體與控制** ESP32、Arduino、C++、馬達與變頻器控制、感測器整合
-**通訊** RS485、Modbus RTU/TCP、UART、Wi-Fi、WebSocket、HTTP
-**硬體設計** Altium Designer、SolidWorks
-**軟體** Python、Raspberry Pi、Jetson Nano
+- **韌體與控制**：ESP32、Arduino、C++、馬達與變頻器控制、感測器整合
+- **通訊**：RS485、Modbus RTU/TCP、UART、Wi-Fi、WebSocket、HTTP
+- **硬體設計**：Altium Designer、SolidWorks
+- **軟體**：Python、Raspberry Pi、Jetson Nano
 
 ### 專案
 
